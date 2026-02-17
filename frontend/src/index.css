@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+  --background: 210 45% 4%;
+  --foreground: 180 6% 70%;
+
+  --card: 210 40% 6%;
+  --card-foreground: 180 6% 70%;
+
+  --popover: 210 40% 6%;
+  --popover-foreground: 180 6% 70%;
+
+  --primary: 175 85% 45%;
+  --primary-foreground: 210 45% 4%;
+
+  --secondary: 210 35% 7%;
+  --secondary-foreground: 180 6% 70%;
+
+  --muted: 210 30% 6%;
+  --muted-foreground: 210 10% 45%;
+
+  --accent: 175 85% 45%;
+  --accent-foreground: 210 45% 4%;
+
+  --destructive: 0 75% 55%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 175 40% 18%;
+  --input: 210 30% 10%;
+  --ring: 175 85% 45%;
+
+  --radius: 0.25rem;
+
+  --cyber-glow: 175 85% 45%;
+  --cyber-dark: 210 50% 2%;
+  --cyber-surface: 210 40% 5%;
+
+  --cyber-warn: 45 100% 55%;
+  --cyber-success: 145 70% 45%;
+  --cyber-red: 0 75% 55%;
+}
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Share Tech Mono", monospace;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Orbitron", sans-serif;
+  }
+  .font-ui {
+    font-family: "Rajdhani", sans-serif;
+  }
+  .font-mono {
+    font-family: "Share Tech Mono", monospace;
+  }
+  .text-glow {
+    color: hsl(var(--primary));
+    text-shadow:
+    0 0 6px hsl(var(--primary) / 0.5),
+    0 0 14px hsl(var(--primary) / 0.25);
+  }
+  .border-glow {
+    border-color: hsl(var(--primary) / 0.4);
+    box-shadow: 0 0 6px hsl(var(--primary) / 0.15),
+      inset 0 0 6px hsl(var(--primary) / 0.05);
+  }
+  .glow-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: hsl(var(--primary));
+    box-shadow: 0 0 6px hsl(var(--primary) / 0.8),
+      0 0 12px hsl(var(--primary) / 0.4);
+  }
+  .scan-line {
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      hsl(var(--primary) / 0.03) 2px,
+      hsl(var(--primary) / 0.03) 4px
+    );
+  }
+}

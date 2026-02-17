@@ -1,3 +1,8 @@
-venv/
+backend/
+conda/
 __pycache__/
-*.pyc
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.DS_Store
+Thumbs.db
